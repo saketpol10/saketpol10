@@ -7,7 +7,7 @@
 
 - 📫 How to reach me **saketpol10@gmail.com**
 
-- 📄 [Know about my experiences]([https://drive.google.com/file/d/1rspNtDd7AITQu7eaHQ_WBwuy8jjwzh2B/view?usp=drive_link](https://drive.google.com/file/d/1ij1YJyBlcqbyKNR_Rwcj8G7buL5z2fhR/view?usp=sharing))
+- 📄 [Know about my experiences](https://drive.google.com/file/d/1rspNtDd7AITQu7eaHQ_WBwuy8jjwzh2B/view?usp=drive_link)
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
